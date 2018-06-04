@@ -1,0 +1,4 @@
+- [ ] Create / Edit / Delete Players
+  - Leave at least 8 players
+- [ ] Create / Edit / Delete Tournaments
+  - Leave at least 1 tournament 
